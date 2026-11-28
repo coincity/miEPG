@@ -1416,7 +1416,7 @@
 66b26681d2d50d00083abe8b,Inuyasha,https://images.pluto.tv/channels/66b26681d2d50d00083abe8b/colorLogoPNG.png
 624b1c8d4321e200073ee421,One Piece,https://images.pluto.tv/channels/624b1c8d4321e200073ee421/colorLogoPNG.png
 5f12141b146d760007934ea7,Pluto TV Junior,https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG.png
-5f1214a637c6fd00079c652f,Pluto TV Kids,https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png
+5f1214a637c6fd00079c652f,Pluto TV Kids,https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG_1795806408950.png
 66c8cae7fed35b0008580ec0,Pluto TV Kids Club,https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG.png
 5f997e44949bc70007a6941e,Turma da Mônica,https://images.pluto.tv/channels/5f997e44949bc70007a6941e/colorLogoPNG_1786485992908.png
 5f5c216df68f920007888315,O Reino Infantil,https://images.pluto.tv/channels/5f5c216df68f920007888315/colorLogoPNG.png
@@ -1426,7 +1426,7 @@
 63da6bcd60bc8f0008a5d364,Baby Shark TV,https://images.pluto.tv/channels/63da6bcd60bc8f0008a5d364/colorLogoPNG.png
 645951c0e94c38000802d2cb,Nickelodeon Toons,https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png
 6824ce10c5d53e1351ceb8d1,Nickelodeon Clássico,https://images.pluto.tv/channels/6824ce10c5d53e1351ceb8d1/colorLogoPNG_1792528439389.png
-62545c0b002f4b0007688b61,Bob Esponja Calça Quadrada,https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG.png
+62545c0b002f4b0007688b61,Bob Esponja Calça Quadrada,https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG_1795805907704.png
 63221e41af69b500076f84e7,Os Padrinhos Mágicos,https://images.pluto.tv/channels/63221e41af69b500076f84e7/colorLogoPNG.png
 63dd5c904e83e700088fb68a,As Tartarugas Ninja,https://images.pluto.tv/channels/63dd5c904e83e700088fb68a/colorLogoPNG_1768926936698.png
 6759eeb1bd523200083b4f29,Avatar: A lenda de Aang,https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png
