@@ -451,7 +451,7 @@
 5eb1afb21486df0007abc57c,CBS News Bay Area,https://images.pluto.tv/channels/5eb1afb21486df0007abc57c/colorLogoPNG.png
 5eb1af2ad345340008fccd1e,CBS News Boston,https://images.pluto.tv/channels/5eb1af2ad345340008fccd1e/colorLogoPNG.png
 5eb1aeb2fd4b8a00076c2047,CBS News Chicago,https://images.pluto.tv/channels/5eb1aeb2fd4b8a00076c2047/colorLogoPNG.png
-5eb1b12146cba40007aa7e5d,CBS News Colorado,https://images.pluto.tv/channels/5eb1b12146cba40007aa7e5d/colorLogoPNG-1643041708234.png
+5eb1b12146cba40007aa7e5d,CBS News Colorado,https://images.pluto.tv/channels/5eb1b12146cba40007aa7e5d/colorLogoPNG_1798444802686.png
 634f2610d5023700078f7dee,CBS News Detroit,https://images.pluto.tv/channels/634f2610d5023700078f7dee/colorLogoPNG.png
 5dc481cda1d430000948a1b4,CBS News Los Angeles,https://images.pluto.tv/channels/5dc481cda1d430000948a1b4/colorLogoPNG.png
 667f2c7b22acab0008b7072b,FOX LOCAL Los Angeles,https://images.pluto.tv/channels/667f2c7b22acab0008b7072b/colorLogoPNG_1766525230432.png
@@ -498,7 +498,6 @@
 5bd8273953ed2c6334ea10f8,Pluto TV Christmas,https://images.pluto.tv/channels/5bd8273953ed2c6334ea10f8/colorLogoPNG.png
 5dc039c65b56d0000945af0e,Pluto TV Mistletoe,https://images.pluto.tv/channels/5dc039c65b56d0000945af0e/colorLogoPNG_1761129270076.png
 63808f6ab313900007c5b1fa,It's a Wonderful Life,https://images.pluto.tv/channels/63808f6ab313900007c5b1fa/colorLogoPNG.png
-64c37e710e086a0009e824ab,That's Christmas,https://images.pluto.tv/channels/64c37e710e086a0009e824ab/colorLogoPNG_1793547746725.png
 5bd8282253ed2c6334ea10fa,Fireplace,https://images.pluto.tv/channels/5bd8282253ed2c6334ea10fa/colorLogoPNG.png
 66a10eacfe11e500084c6925,Flashpoint,https://images.pluto.tv/channels/66a10eacfe11e500084c6925/colorLogoPNG.png
 6a5646b29958da78eaa083bd,Sea Patrol,https://images.pluto.tv/channels/6a5646b29958da78eaa083bd/colorLogoPNG_1784039133556.png
@@ -636,6 +635,7 @@
 68b5a97fc8ef6afa31138718,The Smurfs,https://images.pluto.tv/channels/68b5a97fc8ef6afa31138718/colorLogoPNG_1760380526292.png
 6568a78d635c3c0008765f41,That's Rock,https://images.pluto.tv/channels/6568a78d635c3c0008765f41/colorLogoPNG_1771232975260.png
 69c3c6c912e978ee49277dc7,That's 60s,https://images.pluto.tv/channels/69c3c6c912e978ee49277dc7/colorLogoPNG_1779185580246.png
+64c37e710e086a0009e824ab,That's 70s,https://images.pluto.tv/channels/64c37e710e086a0009e824ab/colorLogoPNG_1798391181778.png
 6490254fd2c47c00083a5743,That's 80s,https://images.pluto.tv/channels/6490254fd2c47c00083a5743/colorLogoPNG_1771233599160.png
 660c209e19ca71000846cf38,That's 90s00s,https://images.pluto.tv/channels/660c209e19ca71000846cf38/colorLogoPNG_1771233902958.png
 604f8f8622166000071a929f,BET Pluto TV,https://images.pluto.tv/channels/604f8f8622166000071a929f/colorLogoPNG.png
@@ -812,14 +812,8 @@
 65ddec1ef7f0af0008be4b65,Pluto TV Series Sci-Fi,https://images.pluto.tv/channels/65ddec1ef7f0af0008be4b65/colorLogoPNG.png
 62ea41f42db3220007db97a6,Pluto TV Christmas,https://images.pluto.tv/channels/62ea41f42db3220007db97a6/colorLogoPNG_1796165267370.png
 66fe4f71b2ffb100080baae3,Pluto TV Hibernation Movies,https://images.pluto.tv/channels/66fe4f71b2ffb100080baae3/colorLogoPNG.png
-6aeb2344525f7ccedc0594c5,Murder, She Wrote,https://images.pluto.tv/channels/6aeb2344525f7ccedc0594c5/colorLogoPNG_1793812469082.png
-6aeb23543c78e938a844472a,Little House on the Prairie,https://images.pluto.tv/channels/6aeb23543c78e938a844472a/colorLogoPNG_1793812534142.png
-6aeb2361201a26e8b11dae9e,Universal Action,https://images.pluto.tv/channels/6aeb2361201a26e8b11dae9e/colorLogoPNG_1793903818129.png
-6aeb235c505ec141429edae4,Universal Crime,https://images.pluto.tv/channels/6aeb235c505ec141429edae4/colorLogoPNG_1793812828594.png
-6aeb236892aa8f3b1f1bfdd9,The Lone Ranger,https://images.pluto.tv/channels/6aeb236892aa8f3b1f1bfdd9/colorLogoPNG_1793814363960.png
 6ae3b4a8505ec1414275274b,The Bold and the Beautiful,https://images.pluto.tv/channels/6ae3b4a8505ec1414275274b/colorLogoPNG_1797267696576.png
 6ae3b529426c6f0841f7fd9a,Untold Stories of the E.R.,https://images.pluto.tv/channels/6ae3b529426c6f0841f7fd9a/colorLogoPNG_1797605348517.png
-6712256349c4060008e9e0f0,Pluto TV Advent Calendar,https://images.pluto.tv/channels/6712256349c4060008e9e0f0/colorLogoPNG.png
 62fb6d4308f5ec0007453c09,Christmas 365,https://images.pluto.tv/channels/62fb6d4308f5ec0007453c09/colorLogoPNG.png
 6729d651c7626f0008b5dacf,Hearties Christmas 2026,https://images.pluto.tv/channels/6729d651c7626f0008b5dacf/colorLogoPNG_1793357896689.png
 67b4b8b47d8025b1610a0a57,The Martha Stewart Channel,https://images.pluto.tv/channels/67b4b8b47d8025b1610a0a57/colorLogoPNG.png
@@ -880,8 +874,11 @@
 62e91384210bec0007ba714c,The Dick Van Dyke Show,https://images.pluto.tv/channels/62e91384210bec0007ba714c/colorLogoPNG.png
 63a2f1dda0d69700078b7cba,I Love Lucy,https://images.pluto.tv/channels/63a2f1dda0d69700078b7cba/colorLogoPNG.png
 68d25c623175a2780d051d3a,Pluto TV Classic TV Variety,https://images.pluto.tv/channels/68d25c623175a2780d051d3a/colorLogoPNG_1758809678864.png
+6aeb2344525f7ccedc0594c5,Murder, She Wrote,https://images.pluto.tv/channels/6aeb2344525f7ccedc0594c5/colorLogoPNG_1793812469082.png
 63da365f60bc8f0008a50f44,Matlock,https://images.pluto.tv/channels/63da365f60bc8f0008a50f44/colorLogoPNG.png
 63e20bd160bc8f0008b4c949,Perry Mason,https://images.pluto.tv/channels/63e20bd160bc8f0008b4c949/colorLogoPNG.png
+6aeb235c505ec141429edae4,Universal Crime,https://images.pluto.tv/channels/6aeb235c505ec141429edae4/colorLogoPNG_1793812828594.png
+6aeb2361201a26e8b11dae9e,Universal Action,https://images.pluto.tv/channels/6aeb2361201a26e8b11dae9e/colorLogoPNG_1793903818129.png
 6ae9d26e426c6f08411649d3,The FBI,https://images.pluto.tv/channels/6ae9d26e426c6f08411649d3/colorLogoPNG_1793728905372.png
 696e61287d2afdec4ff2cb75,Pluto TV Classic TV Crime Drama,https://images.pluto.tv/channels/696e61287d2afdec4ff2cb75/colorLogoPNG_1768842232781.png
 630f1e6073bd1800082107f0,Pluto TV Retro Crime Drama,https://images.pluto.tv/channels/630f1e6073bd1800082107f0/colorLogoPNG.png
@@ -891,6 +888,7 @@
 62bdacc96a3751000811842d,Pluto TV Westerns,https://images.pluto.tv/channels/62bdacc96a3751000811842d/colorLogoPNG.png
 696e647b07ea70192d49f6a5,Bonanza,https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png
 65660223635c3c00086c2578,Rawhide,https://images.pluto.tv/channels/65660223635c3c00086c2578/colorLogoPNG.png
+6aeb236892aa8f3b1f1bfdd9,The Lone Ranger,https://images.pluto.tv/channels/6aeb236892aa8f3b1f1bfdd9/colorLogoPNG_1793814363960.png
 6a56add5f7dc4ada892d374b,The Wild Wild West,https://images.pluto.tv/channels/6a56add5f7dc4ada892d374b/colorLogoPNG_1784069781833.png
 62b97c5f0d8c8e0007cf48b9,Life &amp; Legend of Wyatt Earp,https://images.pluto.tv/channels/62b97c5f0d8c8e0007cf48b9/colorLogoPNG_1785353377746.png
 635659445b4c4700076d2ad1,Walker Texas Ranger,https://images.pluto.tv/channels/635659445b4c4700076d2ad1/colorLogoPNG.png
@@ -941,6 +939,7 @@
 6a56ae6e0cbe9fec861af567,Touched By An Angel,https://images.pluto.tv/channels/6a56ae6e0cbe9fec861af567/colorLogoPNG_1784070124490.png
 6a56ae45c868f8fd9818d59a,7th Heaven,https://images.pluto.tv/channels/6a56ae45c868f8fd9818d59a/colorLogoPNG_1784070025390.png
 62bdaf3470f09a000714a2f6,Degrassi,https://images.pluto.tv/channels/62bdaf3470f09a000714a2f6/colorLogoPNG_1796315747392.png
+6aeb23543c78e938a844472a,Little House on the Prairie,https://images.pluto.tv/channels/6aeb23543c78e938a844472a/colorLogoPNG_1793812534142.png
 62fb9ade112ca70007d8441d,Nonstop Drama,https://images.pluto.tv/channels/62fb9ade112ca70007d8441d/colorLogoPNG.png
 62e922f6675f71000736db3b,Doc Martin,https://images.pluto.tv/channels/62e922f6675f71000736db3b/colorLogoPNG.png
 6ad9030e9cc13e30e3011217,Deal Zone,https://images.pluto.tv/channels/6ad9030e9cc13e30e3011217/colorLogoPNG_1793196289560.png
@@ -1669,14 +1668,8 @@
 5f85ca40eda1b10007b967cd,Conciertos por Stingray,https://images.pluto.tv/channels/5f85ca40eda1b10007b967cd/colorLogoPNG.png
 62ea41f42db3220007db97a6,Pluto TV Christmas,https://images.pluto.tv/channels/62ea41f42db3220007db97a6/colorLogoPNG_1796165267370.png
 66fe4f71b2ffb100080baae3,Pluto TV Hibernation Movies,https://images.pluto.tv/channels/66fe4f71b2ffb100080baae3/colorLogoPNG.png
-6aeb2344525f7ccedc0594c5,Murder, She Wrote,https://images.pluto.tv/channels/6aeb2344525f7ccedc0594c5/colorLogoPNG_1793812469082.png
-6aeb23543c78e938a844472a,Little House on the Prairie,https://images.pluto.tv/channels/6aeb23543c78e938a844472a/colorLogoPNG_1793812534142.png
-6aeb2361201a26e8b11dae9e,Universal Action,https://images.pluto.tv/channels/6aeb2361201a26e8b11dae9e/colorLogoPNG_1793903818129.png
-6aeb235c505ec141429edae4,Universal Crime,https://images.pluto.tv/channels/6aeb235c505ec141429edae4/colorLogoPNG_1793812828594.png
-6aeb236892aa8f3b1f1bfdd9,The Lone Ranger,https://images.pluto.tv/channels/6aeb236892aa8f3b1f1bfdd9/colorLogoPNG_1793814363960.png
 6ae3b4a8505ec1414275274b,The Bold and the Beautiful,https://images.pluto.tv/channels/6ae3b4a8505ec1414275274b/colorLogoPNG_1797267696576.png
 6ae3b529426c6f0841f7fd9a,Untold Stories of the E.R.,https://images.pluto.tv/channels/6ae3b529426c6f0841f7fd9a/colorLogoPNG_1797605348517.png
-6712256349c4060008e9e0f0,Pluto TV Advent Calendar,https://images.pluto.tv/channels/6712256349c4060008e9e0f0/colorLogoPNG.png
 62fb6d4308f5ec0007453c09,Christmas 365,https://images.pluto.tv/channels/62fb6d4308f5ec0007453c09/colorLogoPNG.png
 6729d651c7626f0008b5dacf,Hearties Christmas 2026,https://images.pluto.tv/channels/6729d651c7626f0008b5dacf/colorLogoPNG_1793357896689.png
 67b4b8b47d8025b1610a0a57,The Martha Stewart Channel,https://images.pluto.tv/channels/67b4b8b47d8025b1610a0a57/colorLogoPNG.png
@@ -1737,8 +1730,11 @@
 62e91384210bec0007ba714c,The Dick Van Dyke Show,https://images.pluto.tv/channels/62e91384210bec0007ba714c/colorLogoPNG.png
 63a2f1dda0d69700078b7cba,I Love Lucy,https://images.pluto.tv/channels/63a2f1dda0d69700078b7cba/colorLogoPNG.png
 68d25c623175a2780d051d3a,Pluto TV Classic TV Variety,https://images.pluto.tv/channels/68d25c623175a2780d051d3a/colorLogoPNG_1758809678864.png
+6aeb2344525f7ccedc0594c5,Murder, She Wrote,https://images.pluto.tv/channels/6aeb2344525f7ccedc0594c5/colorLogoPNG_1793812469082.png
 63da365f60bc8f0008a50f44,Matlock,https://images.pluto.tv/channels/63da365f60bc8f0008a50f44/colorLogoPNG.png
 63e20bd160bc8f0008b4c949,Perry Mason,https://images.pluto.tv/channels/63e20bd160bc8f0008b4c949/colorLogoPNG.png
+6aeb235c505ec141429edae4,Universal Crime,https://images.pluto.tv/channels/6aeb235c505ec141429edae4/colorLogoPNG_1793812828594.png
+6aeb2361201a26e8b11dae9e,Universal Action,https://images.pluto.tv/channels/6aeb2361201a26e8b11dae9e/colorLogoPNG_1793903818129.png
 6ae9d26e426c6f08411649d3,The FBI,https://images.pluto.tv/channels/6ae9d26e426c6f08411649d3/colorLogoPNG_1793728905372.png
 696e61287d2afdec4ff2cb75,Pluto TV Classic TV Crime Drama,https://images.pluto.tv/channels/696e61287d2afdec4ff2cb75/colorLogoPNG_1768842232781.png
 630f1e6073bd1800082107f0,Pluto TV Retro Crime Drama,https://images.pluto.tv/channels/630f1e6073bd1800082107f0/colorLogoPNG.png
@@ -1748,6 +1744,7 @@
 62bdacc96a3751000811842d,Pluto TV Westerns,https://images.pluto.tv/channels/62bdacc96a3751000811842d/colorLogoPNG.png
 696e647b07ea70192d49f6a5,Bonanza,https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png
 65660223635c3c00086c2578,Rawhide,https://images.pluto.tv/channels/65660223635c3c00086c2578/colorLogoPNG.png
+6aeb236892aa8f3b1f1bfdd9,The Lone Ranger,https://images.pluto.tv/channels/6aeb236892aa8f3b1f1bfdd9/colorLogoPNG_1793814363960.png
 6a56add5f7dc4ada892d374b,The Wild Wild West,https://images.pluto.tv/channels/6a56add5f7dc4ada892d374b/colorLogoPNG_1784069781833.png
 62b97c5f0d8c8e0007cf48b9,Life &amp; Legend of Wyatt Earp,https://images.pluto.tv/channels/62b97c5f0d8c8e0007cf48b9/colorLogoPNG_1785353377746.png
 635659445b4c4700076d2ad1,Walker Texas Ranger,https://images.pluto.tv/channels/635659445b4c4700076d2ad1/colorLogoPNG.png
@@ -1798,6 +1795,7 @@
 6a56ae6e0cbe9fec861af567,Touched By An Angel,https://images.pluto.tv/channels/6a56ae6e0cbe9fec861af567/colorLogoPNG_1784070124490.png
 6a56ae45c868f8fd9818d59a,7th Heaven,https://images.pluto.tv/channels/6a56ae45c868f8fd9818d59a/colorLogoPNG_1784070025390.png
 62bdaf3470f09a000714a2f6,Degrassi,https://images.pluto.tv/channels/62bdaf3470f09a000714a2f6/colorLogoPNG_1796315747392.png
+6aeb23543c78e938a844472a,Little House on the Prairie,https://images.pluto.tv/channels/6aeb23543c78e938a844472a/colorLogoPNG_1793812534142.png
 62fb9ade112ca70007d8441d,Nonstop Drama,https://images.pluto.tv/channels/62fb9ade112ca70007d8441d/colorLogoPNG.png
 62e922f6675f71000736db3b,Doc Martin,https://images.pluto.tv/channels/62e922f6675f71000736db3b/colorLogoPNG.png
 6ad9030e9cc13e30e3011217,Deal Zone,https://images.pluto.tv/channels/6ad9030e9cc13e30e3011217/colorLogoPNG_1793196289560.png
@@ -2074,7 +2072,6 @@
 612e05b885183d0007958101,Pluto TV Christmas,https://images.pluto.tv/channels/612e05b885183d0007958101/colorLogoPNG_1790837404277.png
 612ce23f51cce000078eeed5,Pluto TV Crackling  Fireplace,https://images.pluto.tv/channels/612ce23f51cce000078eeed5/colorLogoPNG_1796110894407.png
 6b041907bc7fd34dead49c4e,Pluto TV Festive Fireplace,https://images.pluto.tv/channels/6b041907bc7fd34dead49c4e/colorLogoPNG_1795430823069.png
-69ef53e12f4d2b4f9c582e76,That's Christmas,https://images.pluto.tv/channels/69ef53e12f4d2b4f9c582e76/colorLogoPNG_1793547925970.png
 67b482d52f8d3da5924857c6,Streghe,https://images.pluto.tv/channels/67b482d52f8d3da5924857c6/colorLogoPNG.png
 691c5ba253a7a030e7c509d8,Distretto di Polizia,https://images.pluto.tv/channels/691c5ba253a7a030e7c509d8/colorLogoPNG_1797840780037.png
 62442f28afe626000747f195,I Jefferson,https://images.pluto.tv/channels/62442f28afe626000747f195/colorLogoPNG_1779087604763.png
@@ -2164,10 +2161,10 @@
 612375086abc84000738fc03,Inazuma Eleven,https://images.pluto.tv/channels/612375086abc84000738fc03/colorLogoPNG-1668928583258.png
 65b90daed77d450008a43345,Pluto TV Anime,https://images.pluto.tv/channels/65b90daed77d450008a43345/colorLogoPNG_1747395522672.png
 6a4399d27d65ad4fa68a8806,Mr. Bean,https://images.pluto.tv/channels/6a4399d27d65ad4fa68a8806/colorLogoPNG_1784646205585.png
-624da1cd2af90c0007c13205,Avatar,https://images.pluto.tv/channels/624da1cd2af90c0007c13205/colorLogoPNG.png
 68adb5853efb41cd97ce413d,I Puffi,https://images.pluto.tv/channels/68adb5853efb41cd97ce413d/colorLogoPNG_1759447100016.png
-62b57a6752a0060008bc65cd,Due Fantagenitori,https://images.pluto.tv/channels/62b57a6752a0060008bc65cd/colorLogoPNG.png
+624da1cd2af90c0007c13205,Avatar,https://images.pluto.tv/channels/624da1cd2af90c0007c13205/colorLogoPNG.png
 6093f9281db477000759fce0,SpongeBob,https://images.pluto.tv/channels/6093f9281db477000759fce0/colorLogoPNG_1784271002457.png
+62b57a6752a0060008bc65cd,Due Fantagenitori,https://images.pluto.tv/channels/62b57a6752a0060008bc65cd/colorLogoPNG.png
 6093f6f8351eb0000754afb8,Pluto TV Cartoni Animati,https://images.pluto.tv/channels/6093f6f8351eb0000754afb8/colorLogoPNG_1784270298163.png
 67f4f99729b03f18cb36647e,Pluto TV Kids Classics,https://images.pluto.tv/channels/67f4f99729b03f18cb36647e/colorLogoPNG_1784270665487.png
 686cfdf894a028da3aac4252,Barbie &amp; Friends,https://images.pluto.tv/channels/686cfdf894a028da3aac4252/colorLogoPNG_1765896833779.png
@@ -2187,8 +2184,8 @@
 60801976f92a750007a0699c,Pluto TV Real Life,https://images.pluto.tv/channels/60801976f92a750007a0699c/colorLogoPNG_1775123848385.png
 63c923944207be0007fd0887,Pluto TV Viaggi,https://images.pluto.tv/channels/63c923944207be0007fd0887/colorLogoPNG_1774882201565.png
 6661739641af6400080cd8f1,Extreme Makeover Home Edition,https://images.pluto.tv/channels/6661739641af6400080cd8f1/colorLogoPNG.png
-69b1489b5828e7c242d83064,Space Live,https://images.pluto.tv/channels/69b1489b5828e7c242d83064/colorLogoPNG_1775118441487.png
 685a807bd6388ff720b7e3ac,BBC Earth,https://images.pluto.tv/channels/685a807bd6388ff720b7e3ac/colorLogoPNG_1751984592523.png
+69b1489b5828e7c242d83064,Space Live,https://images.pluto.tv/channels/69b1489b5828e7c242d83064/colorLogoPNG_1775118441487.png
 608aa8a5709d6b0007b132fe,Pluto TV Documentari,https://images.pluto.tv/channels/608aa8a5709d6b0007b132fe/colorLogoPNG.png
 65253fdf3fd33c00080214a3,Pluto TV Storia,https://images.pluto.tv/channels/65253fdf3fd33c00080214a3/colorLogoPNG_1773147329671.png
 6a439aae539f6cfa9cd04d27,Pluto TV Arte,https://images.pluto.tv/channels/6a439aae539f6cfa9cd04d27/colorLogoPNG_1785329587571.png
@@ -2201,6 +2198,7 @@
 69ef572280ef8232ceef596b,That's 60s,https://images.pluto.tv/channels/69ef572280ef8232ceef596b/colorLogoPNG_1779270729947.png
 69ef54f3c700cf0140272def,That's 80s,https://images.pluto.tv/channels/69ef54f3c700cf0140272def/colorLogoPNG_1779094967843.png
 69ef55c3b80e144b55d74e36,That's 90s/00s,https://images.pluto.tv/channels/69ef55c3b80e144b55d74e36/colorLogoPNG_1779094979748.png
+69ef53e12f4d2b4f9c582e76,That's 70s,https://images.pluto.tv/channels/69ef53e12f4d2b4f9c582e76/colorLogoPNG_1798391077645.png
 69ef5682980899a9edf1a884,That's Rock,https://images.pluto.tv/channels/69ef5682980899a9edf1a884/colorLogoPNG_1779094988172.png
 6b08517f84f640b0f4699e58,Ex On The Beach Norge,https://images.pluto.tv/channels/6b08517f84f640b0f4699e58/colorLogoPNG_1796209349102.png
 6b0851e8dd2fd502546d72f0,Første date,https://images.pluto.tv/channels/6b0851e8dd2fd502546d72f0/colorLogoPNG_1796209808837.png
@@ -2210,14 +2208,13 @@
 63e38a974e83e70008990da9,Spin City,https://images.pluto.tv/channels/63e38a974e83e70008990da9/colorLogoPNG.png
 6afb0d5b1190f084aed16597,Love Triangle Australia,https://images.pluto.tv/channels/6afb0d5b1190f084aed16597/colorLogoPNG_1796226476320.png
 6afb0e15a0c7adad77fef855,Deal or No Deal Island,https://images.pluto.tv/channels/6afb0e15a0c7adad77fef855/colorLogoPNG_1796210524497.png
-6afc5bb7525f7ccedc52096f,The Bold and the Beautiful,https://images.pluto.tv/channels/6afc5bb7525f7ccedc52096f/colorLogoPNG_1796732683125.png
 6ab521f9ad0d80253c7c399b,BBC Lifestyle,https://images.pluto.tv/channels/6ab521f9ad0d80253c7c399b/colorLogoPNG_1790255875434.png
+6afc5bb7525f7ccedc52096f,The Bold and the Beautiful,https://images.pluto.tv/channels/6afc5bb7525f7ccedc52096f/colorLogoPNG_1796732683125.png
 6afc5dee8f9b493adc0b317d,A Haunting,https://images.pluto.tv/channels/6afc5dee8f9b493adc0b317d/colorLogoPNG_1796745051019.png
 68ef56ada362b63a8dcb5bd9,Pluto TV De beste julespesialene,https://images.pluto.tv/channels/68ef56ada362b63a8dcb5bd9/colorLogoPNG_1762554617819.png
 66fcee104ca31f00080492e0,South Park: Holiday Collection,https://images.pluto.tv/channels/66fcee104ca31f00080492e0/colorLogoPNG.png
 63047bd6b0726b000795341d,Merry Christmas from Viafree,https://images.pluto.tv/channels/63047bd6b0726b000795341d/colorLogoPNG.png
 678f97bc5225b515b49d99c6,Doctor Who: Christmas,https://images.pluto.tv/channels/678f97bc5225b515b49d99c6/colorLogoPNG_1793008688989.png
-6a7d7d54c5ec41dd0f12e029,That's Christmas,https://images.pluto.tv/channels/6a7d7d54c5ec41dd0f12e029/colorLogoPNG_1793538675512.png
 63469827e9a78e0007003990,Pluto TV Julekos,https://images.pluto.tv/channels/63469827e9a78e0007003990/colorLogoPNG_1763711800249.png
 671f4fd9529ac900081c8fd7,Pluto TV Peis,https://images.pluto.tv/channels/671f4fd9529ac900081c8fd7/colorLogoPNG_1731401528049.png
 61c1db901346480007b7c345,Paradise Hotel,https://images.pluto.tv/channels/61c1db901346480007b7c345/colorLogoPNG.png
@@ -2269,8 +2266,8 @@
 63a1c959d9dd51000825d659,Scorpion,https://images.pluto.tv/channels/63a1c959d9dd51000825d659/colorLogoPNG.png
 63dbe78051f5d000083e9249,Numb3rs,https://images.pluto.tv/channels/63dbe78051f5d000083e9249/colorLogoPNG.png
 6964b92b9174e77a0e7dbd81,Klassiske dramaserier fra Viafree,https://images.pluto.tv/channels/6964b92b9174e77a0e7dbd81/colorLogoPNG_1771833546695.png
-61dd5bf8db0b8e00080804ff,BET,https://images.pluto.tv/channels/61dd5bf8db0b8e00080804ff/colorLogoPNG.png
 68c014ee337652ee75dab43b,Highway to Heaven,https://images.pluto.tv/channels/68c014ee337652ee75dab43b/colorLogoPNG-1757418778179.png
+61dd5bf8db0b8e00080804ff,BET,https://images.pluto.tv/channels/61dd5bf8db0b8e00080804ff/colorLogoPNG.png
 698dde17c7f3f49e64e3414a,Flipper: The New Adventures,https://images.pluto.tv/channels/698dde17c7f3f49e64e3414a/colorLogoPNG_1775742020032.png
 693ae65fab5959c036fa6c1e,House of Lies,https://images.pluto.tv/channels/693ae65fab5959c036fa6c1e/colorLogoPNG_1769415741148.png
 69afee52684d0f30872ca43a,From Dusk Till Dawn: The Series,https://images.pluto.tv/channels/69afee52684d0f30872ca43a/colorLogoPNG_1778675467380.png
@@ -2396,6 +2393,7 @@
 61de8d4b8acf6c0007f1c2f3,Bloomberg TV+,https://images.pluto.tv/channels/61de8d4b8acf6c0007f1c2f3/colorLogoPNG.png
 61de8e502c8e9400077e5de7,Euronews,https://images.pluto.tv/channels/61de8e502c8e9400077e5de7/colorLogoPNG.png
 6a7d7d8a0218a8f8ee697113,That's Rock,https://images.pluto.tv/channels/6a7d7d8a0218a8f8ee697113/colorLogoPNG_1786627120870.png
+6a7d7d54c5ec41dd0f12e029,That's 70s,https://images.pluto.tv/channels/6a7d7d54c5ec41dd0f12e029/colorLogoPNG_1798391307572.png
 6a7d7d67a939793d163768d2,That's 80s,https://images.pluto.tv/channels/6a7d7d67a939793d163768d2/colorLogoPNG_1788432585204.png
 6a7d7d7b417a4b67e5a740bc,That's 90s00s,https://images.pluto.tv/channels/6a7d7d7b417a4b67e5a740bc/colorLogoPNG_1786626708941.png
 61c1d759e4ee8d0007bcdb2c,Paw Patrol,https://images.pluto.tv/channels/61c1d759e4ee8d0007bcdb2c/colorLogoPNG.png
@@ -2403,8 +2401,8 @@
 61c1d59a244e500007581861,SvampeBob Firkant,https://images.pluto.tv/channels/61c1d59a244e500007581861/colorLogoPNG.png
 61c1d9b31a9c310008f8ee57,iCarly,https://images.pluto.tv/channels/61c1d9b31a9c310008f8ee57/colorLogoPNG.png
 6178175dbac12b000750d6e6,Familien Thunderman,https://images.pluto.tv/channels/6178175dbac12b000750d6e6/colorLogoPNG.png
-61c1d5055d85c00007cd74f7,Henry Danger,https://images.pluto.tv/channels/61c1d5055d85c00007cd74f7/colorLogoPNG.png
 61c1da718a80a4000704013e,Totally Turtles,https://images.pluto.tv/channels/61c1da718a80a4000704013e/colorLogoPNG.png
+61c1d5055d85c00007cd74f7,Henry Danger,https://images.pluto.tv/channels/61c1d5055d85c00007cd74f7/colorLogoPNG.png
 68adb0a9f84960586ad4a334,Smurfene,https://images.pluto.tv/channels/68adb0a9f84960586ad4a334/colorLogoPNG_1760363292999.png
 67f3fb7d07d2ba4121bd0c8b,Pluto TV Ungdomsserier,https://images.pluto.tv/channels/67f3fb7d07d2ba4121bd0c8b/colorLogoPNG_1748270835177.png
 61c1d459fbb4b50007d24647,Pluto TV Juniorklubben,https://images.pluto.tv/channels/61c1d459fbb4b50007d24647/colorLogoPNG_1748329523918.png
@@ -2441,8 +2439,8 @@
 6afc5c0b250514e0b76cc36a,The Bold and the Beautiful,https://images.pluto.tv/channels/6afc5c0b250514e0b76cc36a/colorLogoPNG_1796732713374.png
 6afc5e684b2fa7f6d2560aeb,A Haunting,https://images.pluto.tv/channels/6afc5e684b2fa7f6d2560aeb/colorLogoPNG_1796745016287.png
 6ab522786b103956d0f17468,BBC Lifestyle,https://images.pluto.tv/channels/6ab522786b103956d0f17468/colorLogoPNG_1790256055811.png
-6ab52001c349e6a78be67ba5,BBC Earth,https://images.pluto.tv/channels/6ab52001c349e6a78be67ba5/colorLogoPNG_1790255262095.png
 6ac36077c3565bfc323e6fcb,Temptation Island USA,https://images.pluto.tv/channels/6ac36077c3565bfc323e6fcb/colorLogoPNG_1792067930225.png
+6ab52001c349e6a78be67ba5,BBC Earth,https://images.pluto.tv/channels/6ab52001c349e6a78be67ba5/colorLogoPNG_1790255262095.png
 69f850988b8e147fa4195ba1,Nathan For You: Real, Uncut &amp; Cringy,https://images.pluto.tv/channels/69f850988b8e147fa4195ba1/colorLogoPNG_1795102671175.png
 63a1a0a20847960007542b15,Spin City,https://images.pluto.tv/channels/63a1a0a20847960007542b15/colorLogoPNG.png
 61c18e1e0cd4cc00076bc4b3,Paradise Hotel,https://images.pluto.tv/channels/61c18e1e0cd4cc00076bc4b3/colorLogoPNG.png
@@ -2456,7 +2454,6 @@
 66fcee79565d3a00088ac033,South Park: Holiday Collection,https://images.pluto.tv/channels/66fcee79565d3a00088ac033/colorLogoPNG_1732002389202.png
 678f9860b83355184cc6d85e,Doctor Who: Christmas,https://images.pluto.tv/channels/678f9860b83355184cc6d85e/colorLogoPNG_1793008755149.png
 690488f374601d957af0106b,Våra värsta år: Jul med familjen Bundy,https://images.pluto.tv/channels/690488f374601d957af0106b/colorLogoPNG_1762249345790.png
-6a7d8049815e1932eb93e15d,That's Christmas,https://images.pluto.tv/channels/6a7d8049815e1932eb93e15d/colorLogoPNG_1793538861120.png
 634695dc6d2a8e0007d739af,Pluto TV Julmys,https://images.pluto.tv/channels/634695dc6d2a8e0007d739af/colorLogoPNG_1763711470440.png
 671f5030c7626f00089ec765,Pluto TV Eldstad,https://images.pluto.tv/channels/671f5030c7626f00089ec765/colorLogoPNG_1731401355906.png
 68c01954f89c82a68b084a50,Afterwork TV,https://images.pluto.tv/channels/68c01954f89c82a68b084a50/colorLogoPNG_1760708260418.png
@@ -2538,8 +2535,8 @@
 67f7d328efc5473b6b4ac5f4,Lyxfällan Norge,https://images.pluto.tv/channels/67f7d328efc5473b6b4ac5f4/colorLogoPNG_1745915912635.png
 643808dce0789d00084797f6,Skönhetsfällan Danmark,https://images.pluto.tv/channels/643808dce0789d00084797f6/colorLogoPNG.png
 6400bf66dff38e00083f4ee8,Camp Kulinaris,https://images.pluto.tv/channels/6400bf66dff38e00083f4ee8/colorLogoPNG.png
-6440f73ee94c380008ccddc8,World of Love Island,https://images.pluto.tv/channels/6440f73ee94c380008ccddc8/colorLogoPNG.png
 692edd6bdb8695f63e14f3b9,Dating Naked UK,https://images.pluto.tv/channels/692edd6bdb8695f63e14f3b9/colorLogoPNG_1768226064331.png
+6440f73ee94c380008ccddc8,World of Love Island,https://images.pluto.tv/channels/6440f73ee94c380008ccddc8/colorLogoPNG.png
 62da7380478a5b0007e610d9,Auction Hunters,https://images.pluto.tv/channels/62da7380478a5b0007e610d9/colorLogoPNG.png
 65a93be02fac9c00083cbac4,Car Chase,https://images.pluto.tv/channels/65a93be02fac9c00083cbac4/colorLogoPNG.png
 651e67763fd33c0008f07170,Cheaters,https://images.pluto.tv/channels/651e67763fd33c0008f07170/colorLogoPNG.png
@@ -2642,6 +2639,7 @@
 61de8fa251cca800076dde41,Bloomberg TV+,https://images.pluto.tv/channels/61de8fa251cca800076dde41/colorLogoPNG.png
 61de90a47365340007f77c27,Euronews,https://images.pluto.tv/channels/61de90a47365340007f77c27/colorLogoPNG.png
 6a7d80838ce7aa0932427863,That's Rock,https://images.pluto.tv/channels/6a7d80838ce7aa0932427863/colorLogoPNG_1786627172202.png
+6a7d8049815e1932eb93e15d,That's 70s,https://images.pluto.tv/channels/6a7d8049815e1932eb93e15d/colorLogoPNG_1798391399797.png
 6a7d805a9547fd4fec6e8fc2,That's 80s,https://images.pluto.tv/channels/6a7d805a9547fd4fec6e8fc2/colorLogoPNG_1788432691808.png
 6a7d806bff94431f8b3112c3,That's 90s00s,https://images.pluto.tv/channels/6a7d806bff94431f8b3112c3/colorLogoPNG_1786626753290.png
 61c181899e0bde0007820035,Paw Patrol,https://images.pluto.tv/channels/61c181899e0bde0007820035/colorLogoPNG.png
@@ -2669,8 +2667,8 @@
 6486e8b48e3c0a0008e56914,Beavis and Butt-Head,https://images.pluto.tv/channels/6486e8b48e3c0a0008e56914/colorLogoPNG.png
 6391e0b4bad1970007ee5733,Våra värsta år,https://images.pluto.tv/channels/6391e0b4bad1970007ee5733/colorLogoPNG.png
 6825efbb9eed174f7ffbe5b0,Man with a Plan,https://images.pluto.tv/channels/6825efbb9eed174f7ffbe5b0/colorLogoPNG_1747316725165.png
-697b5be36dc3c71eb14d728a,Everybody Hates Chris,https://images.pluto.tv/channels/697b5be36dc3c71eb14d728a/colorLogoPNG_1769692239258.png
 69afef4b0306b277744de1e4,The Millers,https://images.pluto.tv/channels/69afef4b0306b277744de1e4/colorLogoPNG_1776168551561.png
+697b5be36dc3c71eb14d728a,Everybody Hates Chris,https://images.pluto.tv/channels/697b5be36dc3c71eb14d728a/colorLogoPNG_1769692239258.png
 654a510d986ad20008a45874,Family Ties,https://images.pluto.tv/channels/654a510d986ad20008a45874/colorLogoPNG.png
 66b22c9aa79dea0008cee4a9,Taxi,https://images.pluto.tv/channels/66b22c9aa79dea0008cee4a9/colorLogoPNG.png
 66a7ab4dcd0d3100084395b4,Caroline in the City,https://images.pluto.tv/channels/66a7ab4dcd0d3100084395b4/colorLogoPNG.png
@@ -2692,8 +2690,8 @@
 6afb0cf3250514e0b766469a,Love Triangle Australia,https://images.pluto.tv/channels/6afb0cf3250514e0b766469a/colorLogoPNG_1796226424617.png
 6afb0ddfb84d0675657204e1,Deal or No Deal Island,https://images.pluto.tv/channels/6afb0ddfb84d0675657204e1/colorLogoPNG_1796210222191.png
 6ab5218167b298a0f0cf6dbc,BBC Lifestyle,https://images.pluto.tv/channels/6ab5218167b298a0f0cf6dbc/colorLogoPNG_1790255737321.png
-63e3b25bc111bc0008ef4b94,Spin City,https://images.pluto.tv/channels/63e3b25bc111bc0008ef4b94/colorLogoPNG.png
 6ab51f266d05845d59fa159b,BBC Earth,https://images.pluto.tv/channels/6ab51f266d05845d59fa159b/colorLogoPNG_1790255034376.png
+63e3b25bc111bc0008ef4b94,Spin City,https://images.pluto.tv/channels/63e3b25bc111bc0008ef4b94/colorLogoPNG.png
 69aff39bf59c873b7b8766eb,Nathan For You: Real, Uncut &amp; Cringy,https://images.pluto.tv/channels/69aff39bf59c873b7b8766eb/colorLogoPNG_1795102636199.png
 62bed8cc511d4b00070eaecb,Masterchef Jul,https://images.pluto.tv/channels/62bed8cc511d4b00070eaecb/colorLogoPNG.png
 6525426e81f942000833d131,Andersens Julehemmelighed,https://images.pluto.tv/channels/6525426e81f942000833d131/colorLogoPNG.png
@@ -2705,15 +2703,14 @@
 678f96d6f5c74bff95c4abba,Doctor Who: Christmas,https://images.pluto.tv/channels/678f96d6f5c74bff95c4abba/colorLogoPNG_1793008614974.png
 6708f068a07d1a000800b403,Frasiers herlige højtider,https://images.pluto.tv/channels/6708f068a07d1a000800b403/colorLogoPNG_1730529153633.png
 690488ab43169995352e51c0,Vore værste år: Jul med familien Bundy,https://images.pluto.tv/channels/690488ab43169995352e51c0/colorLogoPNG_1762248530076.png
-6a7d7e95ff94431f8b311276,That's Christmas,https://images.pluto.tv/channels/6a7d7e95ff94431f8b311276/colorLogoPNG_1793548187642.png
 62cd738010bb02000700521f,Pluto TV Julehygge,https://images.pluto.tv/channels/62cd738010bb02000700521f/colorLogoPNG_1763711833847.png
 671f4f8cdaad7f00086c4371,Pluto TV Pejs,https://images.pluto.tv/channels/671f4f8cdaad7f00086c4371/colorLogoPNG_1731401609396.png
 61c19af83fae0a00078c8918,Paradise Hotel,https://images.pluto.tv/channels/61c19af83fae0a00078c8918/colorLogoPNG.png
 662b71658dd8160008fc3abf,Paradise Hotel: Under lagnerne,https://images.pluto.tv/channels/662b71658dd8160008fc3abf/colorLogoPNG.png
 629e095e511d4b00070c9f44,Paradise,https://images.pluto.tv/channels/629e095e511d4b00070c9f44/colorLogoPNG.png
 61c19b7785706b00072d421a,Luksusfælden,https://images.pluto.tv/channels/61c19b7785706b00072d421a/colorLogoPNG.png
-63a42df60cc44a0007dd47f8,Robinson Ekspeditionen,https://images.pluto.tv/channels/63a42df60cc44a0007dd47f8/colorLogoPNG.png
 688a20c69034bd35f34aaa9e,Simba Prisen,https://images.pluto.tv/channels/688a20c69034bd35f34aaa9e/colorLogoPNG_1756968851681.png
+63a42df60cc44a0007dd47f8,Robinson Ekspeditionen,https://images.pluto.tv/channels/63a42df60cc44a0007dd47f8/colorLogoPNG.png
 69f85041460b8b0496d4ca16,Divaernes Dilemmaer,https://images.pluto.tv/channels/69f85041460b8b0496d4ca16/colorLogoPNG_1788786889793.png
 69c290eeed1b1f1acb446dd8,Gustav &amp; Linse på udebane,https://images.pluto.tv/channels/69c290eeed1b1f1acb446dd8/colorLogoPNG_1778675778733.png
 6969fc6c3b9ce349c9e41670,Fristet,https://images.pluto.tv/channels/6969fc6c3b9ce349c9e41670/colorLogoPNG_1774366158444.png
@@ -2860,8 +2857,8 @@
 660d667519ca71000849a1e1,Koch'en på toppen,https://images.pluto.tv/channels/660d667519ca71000849a1e1/colorLogoPNG.png
 6915e0eda570568f53435398,Afterwork TV,https://images.pluto.tv/channels/6915e0eda570568f53435398/colorLogoPNG_1763041866028.png
 627254d6ba35210007e5d4ca,Project Runway,https://images.pluto.tv/channels/627254d6ba35210007e5d4ca/colorLogoPNG.png
-682b385876963fba9abf0f26,Iron Chef,https://images.pluto.tv/channels/682b385876963fba9abf0f26/colorLogoPNG_1747663110321.png
 6a329b4aff3691f8e69cc74f,The Bob Ross Channel,https://images.pluto.tv/channels/6a329b4aff3691f8e69cc74f/colorLogoPNG_1782465052673.png
+682b385876963fba9abf0f26,Iron Chef,https://images.pluto.tv/channels/682b385876963fba9abf0f26/colorLogoPNG_1747663110321.png
 61c194ff6f23a7000780073a,Hell's Kitchen,https://images.pluto.tv/channels/61c194ff6f23a7000780073a/colorLogoPNG.png
 65d7239066eec8000881e293,Come Dine with Me,https://images.pluto.tv/channels/65d7239066eec8000881e293/colorLogoPNG.png
 63c96203636b7e0007d35090,Tareq Taylor's Nordic Cookery,https://images.pluto.tv/channels/63c96203636b7e0007d35090/colorLogoPNG.png
@@ -2933,6 +2930,7 @@
 61de991729cd4a00079f812b,Bloomberg TV+,https://images.pluto.tv/channels/61de991729cd4a00079f812b/colorLogoPNG.png
 61de96114757070008d33cae,Euronews,https://images.pluto.tv/channels/61de96114757070008d33cae/colorLogoPNG.png
 6a7d7f8f57bd65df5db7e96f,That's Rock,https://images.pluto.tv/channels/6a7d7f8f57bd65df5db7e96f/colorLogoPNG_1786627144229.png
+6a7d7e95ff94431f8b311276,That's 70s,https://images.pluto.tv/channels/6a7d7e95ff94431f8b311276/colorLogoPNG_1798390790125.png
 6a7d7f5c8ce7aa093242784a,That's 80s,https://images.pluto.tv/channels/6a7d7f5c8ce7aa093242784a/colorLogoPNG_1788432637893.png
 6a7d7f79496b635ad6067d2a,That's 90s00s,https://images.pluto.tv/channels/6a7d7f79496b635ad6067d2a/colorLogoPNG_1786626729215.png
 61c0b6cffb9ae40007d099fe,Paw Patrol,https://images.pluto.tv/channels/61c0b6cffb9ae40007d099fe/colorLogoPNG.png
